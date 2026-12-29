@@ -2,15 +2,15 @@
 
 <div align="center">
 
-[![Oyun Sürümü - Steam](https://img.shields.io/badge/Steam%20S%C3%BCr%C3%BCm%C3%BC-v0.208.0-1b2838.svg?logo=steam&logoColor=white)](https://store.steampowered.com/app/2707930/Palia/)
-[![Oyun Sürümü - Epic Games](https://img.shields.io/badge/Epic%20Games-v0.208.1-313131.svg?logo=epicgames&logoColor=white)](https://store.epicgames.com/tr/p/palia-123447)
+[![Oyun Sürümü - Steam](https://img.shields.io/badge/Steam%20S%C3%BCr%C3%BCm%C3%BC-v0.209.0-1b2838.svg?logo=steam&logoColor=white)](https://store.steampowered.com/app/2707930/Palia/)
+[![Oyun Sürümü - Epic Games](https://img.shields.io/badge/Epic%20Games-v0.209.1-313131.svg?logo=epicgames&logoColor=white)](https://store.epicgames.com/tr/p/palia-123447)
 [![Durum](https://img.shields.io/badge/Durum-G%C3%BCncel%20%26%20%C3%87al%C4%B1%C5%9F%C4%B1yor-brightgreen.svg)]()
 [![Geliştirme](https://img.shields.io/badge/Geli%C5%9Ftirildi-Google%20Antigravity-4285F4.svg?logo=google&logoColor=white)]()
 [![Lisans](https://img.shields.io/badge/Lisans-CC--BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 
 **Singularity 6 tarafından geliştirilen popüler yaşam simülasyonu ve MMO oyunu Palia için hazırlanmış kapsamlı, güncel ve topluluk odaklı Türkçe yama modudur.**
 
-[Kurulum Rehberi](#-kurulum-rehberi) • [İndirme Bağlantıları](#-indirme-bağlantıları-v0208x) • [Çeviri Seçenekleri](#-çeviri-seçenekleri-hangisini-seçmelisiniz) • [SSS](#-sıkça-sorulan-sorular-sss)
+[Kurulum Rehberi](#-kurulum-rehberi) • [İndirme Bağlantıları](#-indirme-bağlantıları-v0209x) • [Çeviri Seçenekleri](#-çeviri-seçenekleri-hangisini-seçmelisiniz) • [SSS](#-sıkça-sorulan-sorular-sss)
 
 </div>
 
@@ -42,18 +42,20 @@ Palia; devasa bir zanaatkarlık (crafting), yüzlerce görev ve malzeme çeşitl
 
 ---
 
-## 📥 İndirme Bağlantıları (v0.208.x)
+## 📥 İndirme Bağlantıları (v0.209.x)
 
 Aşağıdaki tablodan oyunu oynadığınız platforma ve tercih ettiğiniz çeviri moduna göre uygun paketi indirebilirsiniz:
 
 | Platform | Çeviri Modu | Oyun Sürümü | Paket İçeriği | İndirme Bağlantısı |
 | :--- | :--- | :---: | :--- | :--- |
-| **Steam** | 🇹🇷 **Tam Türkçe** (%100) | `v0.208.0` | Hazır `.pak` + Kurulum Notu | [⬇️ İndir (Zip)](https://github.com/aytacesmebasi/palia-turkce-yama/releases/download/v0.208.0/Palia_Steam_v0.208.0_Full_Turkce.zip) |
-| **Steam** | 🧭 **Rehber Uyumlu** (Görev/Eşyalar EN) | `v0.208.0` | Hazır `.pak` + Kurulum Notu | [⬇️ İndir (Zip)](https://github.com/aytacesmebasi/palia-turkce-yama/releases/download/v0.208.0/Palia_Steam_v0.208.0_Rehber_Uyumlu.zip) |
-| **Epic Games** | 🇹🇷 **Tam Türkçe** (%100) | `v0.208.1` | Hazır `.pak` + Kurulum Notu | [⬇️ İndir (Zip)](https://github.com/aytacesmebasi/palia-turkce-yama/releases/download/v0.208.0/Palia_Epic_v0.208.1_Full_Turkce.zip) |
-| **Epic Games** | 🧭 **Rehber Uyumlu** (Görev/Eşyalar EN) | `v0.208.1` | Hazır `.pak` + Kurulum Notu | [⬇️ İndir (Zip)](https://github.com/aytacesmebasi/palia-turkce-yama/releases/download/v0.208.0/Palia_Epic_v0.208.1_Rehber_Uyumlu.zip) |
+| **Steam** | 🇹🇷 **Tam Türkçe** (%100) | `v0.209.0` | Hazır `.pak` + Kurulum Notu | [⬇️ İndir (Zip)](https://github.com/aytacesmebasi/palia-turkce-yama/releases/download/v0.209.0/Palia_Steam_v0.209.0_Full_Turkce.zip) |
+| **Steam** | 🧭 **Rehber Uyumlu** (Görev/Eşyalar EN) | `v0.209.0` | Hazır `.pak` + Kurulum Notu | [⬇️ İndir (Zip)](https://github.com/aytacesmebasi/palia-turkce-yama/releases/download/v0.209.0/Palia_Steam_v0.209.0_Rehber_Uyumlu.zip) |
+| **Epic Games** | 🇹🇷 **Tam Türkçe** (%100) | `v0.209.1` | Hazır `.pak` + Kurulum Notu | [⬇️ İndir (Zip)](https://github.com/aytacesmebasi/palia-turkce-yama/releases/download/v0.209.0/Palia_Epic_v0.209.1_Full_Turkce.zip) |
+| **Epic Games** | 🧭 **Rehber Uyumlu** (Görev/Eşyalar EN) | `v0.209.1` | Hazır `.pak` + Kurulum Notu | [⬇️ İndir (Zip)](https://github.com/aytacesmebasi/palia-turkce-yama/releases/download/v0.209.0/Palia_Epic_v0.209.1_Rehber_Uyumlu.zip) |
 
 > ℹ️ *İndirdiğiniz ZIP arşivi içerisinde dosya doğrudan orijinal adı olan **`pakchunk0-WindowsClient.pak`** olarak bulunmaktadır. Dosya adını değiştirmenize gerek yoktur.*
+>
+> 📦 *Eski sürümler (ör. [v0.208.0](https://github.com/aytacesmebasi/palia-turkce-yama/releases/tag/v0.208.0)) için [Releases](https://github.com/aytacesmebasi/palia-turkce-yama/releases) sayfasını inceleyebilirsiniz.*
 
 ---
 
@@ -78,9 +80,9 @@ Kurulum oldukça basittir ve yalnızca birkaç saniye sürer:
 1. İndirdiğiniz `.zip` arşivini açın ve içindeki `pakchunk0-WindowsClient.pak` dosyasını kopyalayın.
 2. Epic Games'in oyunu kurduğu dizindeki **`Paks`** klasörünü açın:
    ```text
-   C:\Program Files\Epic Games\Palia\Palia\Content\Paks\
+   C:\Program Files\Epic Games\Palia\Client\Palia\Content\Paks\
    ```
-   *(Farklı bir diske kurduysanız: `[Sürücü]:\Epic Games\Palia\Palia\Content\Paks\`)*
+   *(Farklı bir diske kurduysanız: `[Sürücü]:\Epic Games\Palia\Client\Palia\Content\Paks\`)*
 3. **Yedekleme Adımı (Önerilir):** İleride yamayı kaldırmak veya orijinal dosyaya dönmek isterseniz, klasördeki mevcut orijinal `pakchunk0-WindowsClient.pak` dosyasının adını **`pakchunk0-WindowsClient.pak.bak`** olarak değiştirin.
 4. İndirdiğiniz Türkçe `pakchunk0-WindowsClient.pak` dosyasını bu klasöre yapıştırın.
 5. Oyunu Epic Games Launcher üzerinden başlatın!
